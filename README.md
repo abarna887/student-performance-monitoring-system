@@ -1,49 +1,59 @@
 
 # 🎓 Student Performance Monitoring System (SPMS)
 
-## 📖 Overview
-
-The **Student Performance Monitoring System (SPMS)** is a full-stack web application designed to simplify and automate the process of monitoring student academic performance. The system provides secure, role-based access for **Admin, Faculty, Students, and Parents**, enabling efficient management of student records, attendance, skill assessments, and academic progress.
-
-It automatically generates performance reports based on students' marks and attendance, while also sending email notifications to keep students informed about their academic performance, low scores, and important updates. The platform helps educational institutions make data-driven decisions and improve student outcomes through centralized performance tracking and analytics.
+> A Full-Stack Web Application for Monitoring, Evaluating, and Improving Student Academic Performance.
 
 ---
 
-## ✨ Key Features
+# 📖 Overview
 
-- 🔐 Secure Login & Role-Based Authentication
+The **Student Performance Monitoring System (SPMS)** is a web-based application developed to help educational institutions efficiently manage and monitor student academic performance. The system provides secure role-based access for **Admin, Faculty, Student, and Parent** users, enabling seamless management of academic records, attendance, skill assessments, and performance reports.
+
+SPMS automates report generation based on student marks, sends email alerts for important academic updates, and includes an **AI-powered Learning Assistant** that analyzes student performance and provides personalized recommendations to improve learning outcomes.
+
+---
+
+# ✨ Key Features
+
+- 🔐 Secure Role-Based Authentication
 - 👨‍💼 Admin Dashboard
 - 👩‍🏫 Faculty Dashboard
 - 👨‍🎓 Student Dashboard
 - 👨‍👩‍👧 Parent Dashboard
 - 📚 Student & Faculty Management
 - 📅 Attendance Management
-- 📝 Skill-Based Performance Evaluation
-- 📄 Automatic Performance Report Generation Based on Marks
-- 📧 Automated Email Alerts for Performance Updates
-- 📊 Performance Analytics & Data Visualization
+- 📝 Skill-Based Assessment
+- 📊 Performance Tracking & Analytics
+- 📄 Automatic Performance Report Generation Based on Student Marks
+- 📧 Automated Email Alerts for Students
+- 🤖 AI-Powered Learning Assistant
+  - Analyzes student performance.
+  - Identifies weak subject areas.
+  - Recommends relevant courses and learning resources.
+  - Provides personalized improvement suggestions.
+  - Guides students to improve academic performance.
 - 📱 QR Code-Based Mobile Access
-- 💾 Secure Database Management
+- 💾 Secure Data Storage
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Technology Stack
 
-**Frontend**
+## Frontend
 - HTML5
 - CSS3
 - JavaScript
 - Bootstrap
 
-**Backend**
+## Backend
 - Java
 - Spring Boot
 - Spring Data JPA
 
-**Database**
+## Database
 - MySQL
 
-**Tools**
+## Tools & Technologies
 - Maven
 - Git & GitHub
 - Postman
@@ -53,30 +63,65 @@ It automatically generates performance reports based on students' marks and atte
 
 ---
 
-## 🎯 Objective
+# 🏗️ Modules
 
-To provide an efficient, secure, and automated platform for tracking student academic performance, reducing manual work, and improving communication between administrators, faculty, students, and parents.
+### 👨‍💼 Admin
+- Manage Students
+- Manage Faculty
+- Manage Departments
+- Generate Reports
+- Monitor Overall Performance
+
+### 👩‍🏫 Faculty
+- Record Attendance
+- Enter Student Marks
+- Evaluate Skills
+- Track Student Progress
+
+### 👨‍🎓 Student
+- View Attendance
+- View Performance Reports
+- Access AI Learning Assistant
+- Receive Email Notifications
+- View Skill Assessments
+
+### 👨‍👩‍👧 Parent
+- Monitor Student Progress
+- View Attendance
+- View Academic Reports
 
 ---
 
-## 🚀 Future Enhancements
+# 🎯 Project Objectives
 
-- AI-Based Performance Prediction
-- SMS & Push Notifications
-- Mobile Application
-- Cloud Deployment
-- Advanced Analytics Dashboard
-
----
-
-## 👩‍💻 Developer
-
-**Abarna A**  
-MCA Graduate | Java Full Stack Developer
+- Digitize student performance management.
+- Reduce manual academic evaluation.
+- Generate reports automatically.
+- Improve communication between faculty, students, and parents.
+- Provide AI-based personalized learning guidance.
+- Improve student academic performance through data-driven insights.
 
 ---
 
-## 📄 License
+# 🚀 Future Enhancements
 
-This project is intended for educational and learning
-# �
+- 📱 Android & iOS Mobile Application
+- ☁️ Cloud Deployment (AWS/Azure)
+- 🔔 Push Notifications
+- 🌐 Multi-language Support
+- 📹 Parent–Faculty Meeting Integration
+- 📈 Advanced Analytics Dashboard
+
+---
+
+# 👩‍💻 Developer
+
+**Abarna A**
+
+**MCA Graduate | Java Full Stack Developer**
+
+---
+
+# 📄 License
+
+This project is developed for educational and learning purposes.
